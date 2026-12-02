@@ -1,0 +1,50 @@
+# Environment & secrets — NEVER commit these
+.env
+*.env
+.env.local
+.env.production
+firebase-credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Node / React Native / Expo
+node_modules/
+.expo/
+dist/
+build/
+*.tsbuildinfo
+.turbo/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Runtime
+logs/
+.pids/
+
+# Local test credentials
+test-accounts.txt
+
+# Uploaded media
+backend/media/

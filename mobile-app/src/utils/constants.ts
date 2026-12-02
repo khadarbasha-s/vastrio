@@ -1,0 +1,9 @@
+export const ROLES = {
+  CUSTOMER: "ROLE_CUSTOMER",
+  SELLER: "ROLE_SELLER",
+  DELIVERY: "ROLE_DELIVERY",
+  ADMIN: "ROLE_ADMIN",
+} as const;
+
+export const OTP_LENGTH = 6;
+export const OTP_RESEND_COOLDOWN_SECONDS = 30;
